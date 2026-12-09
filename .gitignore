@@ -10,3 +10,6 @@ venv/
 Thumbs.db
 .vscode/
 .idea/
+
+# Slide build intermediates
+slides/_build/
