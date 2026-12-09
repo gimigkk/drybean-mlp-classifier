@@ -51,8 +51,9 @@ jupyter nbconvert --to notebook --execute --inplace notebook.ipynb
 │   ├── presentasi.pdf           # Slide presentasi final (12 halaman, 16:9)
 │   ├── presentasi.pptx          # Slide presentasi final dengan animasi training GIF (16:9)
 │   └── scripts/                 # Skrip pembangun slide HTML/PDF & GIF training PPTX
+├── scripts/
+│   └── build_laporan.py         # Skrip HTML/CSS -> WeasyPrint untuk membangun & mengedit laporan.pdf
 ├── laporan.pdf                  # Laporan akhir proyek (format PPKI IPB)
-├── laporan.docx                 # Versi Word (.docx) laporan akhir agar mudah diedit
 ├── notebook.ipynb               # Notebook eksperimen end-to-end (runnable top-to-bottom)
 └── README.md
 ```
