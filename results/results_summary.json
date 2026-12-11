@@ -1,0 +1,2174 @@
+{
+  "meta": {
+    "versions": {
+      "python": "3.13.18",
+      "numpy": "2.4.6",
+      "pandas": "2.2.3",
+      "scikit-learn": "1.6.1",
+      "scipy": "1.16.3",
+      "imbalanced-learn": "0.14.2",
+      "shap": "0.54.1",
+      "matplotlib": "3.10.0"
+    },
+    "seeds": [
+      42,
+      7,
+      123,
+      2024,
+      31337
+    ],
+    "max_iter": 500,
+    "cv_folds": 5,
+    "fast_mode": false,
+    "runtime_minutes": 42.59
+  },
+  "dataset": {
+    "source": "repo GitHub kelompok",
+    "rows": 13611,
+    "features": 16,
+    "missing": 0,
+    "duplicates": 68,
+    "imbalance_ratio": 6.79,
+    "max_scale_ratio": 71831654.5,
+    "high_corr_pairs_095": 15
+  },
+  "audit_class_distribution": [
+    {
+      "Kelas": "DERMASON",
+      "Jumlah": 3546,
+      "Persentase (%)": 26.05
+    },
+    {
+      "Kelas": "SIRA",
+      "Jumlah": 2636,
+      "Persentase (%)": 19.37
+    },
+    {
+      "Kelas": "SEKER",
+      "Jumlah": 2027,
+      "Persentase (%)": 14.89
+    },
+    {
+      "Kelas": "HOROZ",
+      "Jumlah": 1928,
+      "Persentase (%)": 14.17
+    },
+    {
+      "Kelas": "CALI",
+      "Jumlah": 1630,
+      "Persentase (%)": 11.98
+    },
+    {
+      "Kelas": "BARBUNYA",
+      "Jumlah": 1322,
+      "Persentase (%)": 9.71
+    },
+    {
+      "Kelas": "BOMBAY",
+      "Jumlah": 522,
+      "Persentase (%)": 3.84
+    }
+  ],
+  "high_correlation_pairs": [
+    {
+      "Fitur 1": "Area",
+      "Fitur 2": "ConvexArea",
+      "Pearson r": 0.9999
+    },
+    {
+      "Fitur 1": "Compactness",
+      "Fitur 2": "ShapeFactor3",
+      "Pearson r": 0.9987
+    },
+    {
+      "Fitur 1": "Perimeter",
+      "Fitur 2": "EquivDiameter",
+      "Pearson r": 0.9914
+    },
+    {
+      "Fitur 1": "AspectRation",
+      "Fitur 2": "Compactness",
+      "Pearson r": -0.9877
+    },
+    {
+      "Fitur 1": "ConvexArea",
+      "Fitur 2": "EquivDiameter",
+      "Pearson r": 0.9852
+    },
+    {
+      "Fitur 1": "Area",
+      "Fitur 2": "EquivDiameter",
+      "Pearson r": 0.985
+    },
+    {
+      "Fitur 1": "Eccentricity",
+      "Fitur 2": "ShapeFactor3",
+      "Pearson r": -0.9811
+    },
+    {
+      "Fitur 1": "AspectRation",
+      "Fitur 2": "ShapeFactor3",
+      "Pearson r": -0.9786
+    },
+    {
+      "Fitur 1": "Perimeter",
+      "Fitur 2": "MajorAxisLength",
+      "Pearson r": 0.9773
+    },
+    {
+      "Fitur 1": "Eccentricity",
+      "Fitur 2": "Compactness",
+      "Pearson r": -0.9703
+    },
+    {
+      "Fitur 1": "Perimeter",
+      "Fitur 2": "ConvexArea",
+      "Pearson r": 0.9677
+    },
+    {
+      "Fitur 1": "Area",
+      "Fitur 2": "Perimeter",
+      "Pearson r": 0.9667
+    },
+    {
+      "Fitur 1": "MajorAxisLength",
+      "Fitur 2": "EquivDiameter",
+      "Pearson r": 0.9617
+    },
+    {
+      "Fitur 1": "Area",
+      "Fitur 2": "MinorAxisLength",
+      "Pearson r": 0.9516
+    },
+    {
+      "Fitur 1": "MinorAxisLength",
+      "Fitur 2": "ConvexArea",
+      "Pearson r": 0.9513
+    }
+  ],
+  "split": {
+    "unique": 13543,
+    "train": 9480,
+    "val": 2031,
+    "test": 2032,
+    "class_mapping": {
+      "0": "BARBUNYA",
+      "1": "BOMBAY",
+      "2": "CALI",
+      "3": "DERMASON",
+      "4": "HOROZ",
+      "5": "SEKER",
+      "6": "SIRA"
+    }
+  },
+  "b1_dt_cv_grid": [
+    {
+      "max_depth": "14",
+      "min_samples_leaf": 20,
+      "mean_train_score": 0.9375386058,
+      "mean_test_score": 0.9199110804,
+      "std_test_score": 0.0036668724
+    },
+    {
+      "max_depth": "12",
+      "min_samples_leaf": 20,
+      "mean_train_score": 0.9375386058,
+      "mean_test_score": 0.9197928952,
+      "std_test_score": 0.003497773
+    },
+    {
+      "max_depth": "16",
+      "min_samples_leaf": 20,
+      "mean_train_score": 0.9375386058,
+      "mean_test_score": 0.9193596138,
+      "std_test_score": 0.0029577924
+    },
+    {
+      "max_depth": "10",
+      "min_samples_leaf": 20,
+      "mean_train_score": 0.9374674489,
+      "mean_test_score": 0.9193232283,
+      "std_test_score": 0.0029214283
+    },
+    {
+      "max_depth": "None",
+      "min_samples_leaf": 20,
+      "mean_train_score": 0.9375386058,
+      "mean_test_score": 0.9192405721,
+      "std_test_score": 0.002837923
+    },
+    {
+      "max_depth": "20",
+      "min_samples_leaf": 20,
+      "mean_train_score": 0.9375386058,
+      "mean_test_score": 0.9192405721,
+      "std_test_score": 0.002837923
+    },
+    {
+      "max_depth": "12",
+      "min_samples_leaf": 5,
+      "mean_train_score": 0.9620585023,
+      "mean_test_score": 0.917155449,
+      "std_test_score": 0.0014335975
+    },
+    {
+      "max_depth": "10",
+      "min_samples_leaf": 10,
+      "mean_train_score": 0.9482304752,
+      "mean_test_score": 0.9170518122,
+      "std_test_score": 0.002823882
+    },
+    {
+      "max_depth": "10",
+      "min_samples_leaf": 5,
+      "mean_train_score": 0.957884098,
+      "mean_test_score": 0.9166328799,
+      "std_test_score": 0.0023168364
+    },
+    {
+      "max_depth": "12",
+      "min_samples_leaf": 1,
+      "mean_train_score": 0.986913808,
+      "mean_test_score": 0.9162516261,
+      "std_test_score": 0.0038531606
+    },
+    {
+      "max_depth": "12",
+      "min_samples_leaf": 10,
+      "mean_train_score": 0.9490402977,
+      "mean_test_score": 0.9160460769,
+      "std_test_score": 0.0036327135
+    },
+    {
+      "max_depth": "16",
+      "min_samples_leaf": 10,
+      "mean_train_score": 0.9490889796,
+      "mean_test_score": 0.9160188808,
+      "std_test_score": 0.0037394535
+    },
+    {
+      "max_depth": "20",
+      "min_samples_leaf": 10,
+      "mean_train_score": 0.9490889796,
+      "mean_test_score": 0.9158219753,
+      "std_test_score": 0.003352145
+    },
+    {
+      "max_depth": "None",
+      "min_samples_leaf": 10,
+      "mean_train_score": 0.9490889796,
+      "mean_test_score": 0.9158219753,
+      "std_test_score": 0.003352145
+    },
+    {
+      "max_depth": "14",
+      "min_samples_leaf": 5,
+      "mean_train_score": 0.9630924503,
+      "mean_test_score": 0.9158197375,
+      "std_test_score": 0.0022478473
+    },
+    {
+      "max_depth": "14",
+      "min_samples_leaf": 10,
+      "mean_train_score": 0.9490889796,
+      "mean_test_score": 0.9157452735,
+      "std_test_score": 0.0033545091
+    },
+    {
+      "max_depth": "10",
+      "min_samples_leaf": 1,
+      "mean_train_score": 0.9735043504,
+      "mean_test_score": 0.915347365,
+      "std_test_score": 0.0056538636
+    },
+    {
+      "max_depth": "8",
+      "min_samples_leaf": 20,
+      "mean_train_score": 0.9314089296,
+      "mean_test_score": 0.9150623518,
+      "std_test_score": 0.0035505229
+    },
+    {
+      "max_depth": "None",
+      "min_samples_leaf": 5,
+      "mean_train_score": 0.9632258934,
+      "mean_test_score": 0.9147326275,
+      "std_test_score": 0.0033075164
+    },
+    {
+      "max_depth": "16",
+      "min_samples_leaf": 5,
+      "mean_train_score": 0.9632258934,
+      "mean_test_score": 0.9145898899,
+      "std_test_score": 0.0034713776
+    },
+    {
+      "max_depth": "20",
+      "min_samples_leaf": 5,
+      "mean_train_score": 0.9632258934,
+      "mean_test_score": 0.9145810848,
+      "std_test_score": 0.0032037528
+    },
+    {
+      "max_depth": "12",
+      "min_samples_leaf": 2,
+      "mean_train_score": 0.9760175766,
+      "mean_test_score": 0.9134042562,
+      "std_test_score": 0.0057272172
+    },
+    {
+      "max_depth": "8",
+      "min_samples_leaf": 5,
+      "mean_train_score": 0.9422863198,
+      "mean_test_score": 0.913378452,
+      "std_test_score": 0.001285294
+    },
+    {
+      "max_depth": "8",
+      "min_samples_leaf": 1,
+      "mean_train_score": 0.9484110251,
+      "mean_test_score": 0.9131879503,
+      "std_test_score": 0.0009862634
+    },
+    {
+      "max_depth": "7",
+      "min_samples_leaf": 20,
+      "mean_train_score": 0.9252413955,
+      "mean_test_score": 0.9130600758,
+      "std_test_score": 0.006366989
+    },
+    {
+      "max_depth": "10",
+      "min_samples_leaf": 2,
+      "mean_train_score": 0.9663213818,
+      "mean_test_score": 0.9127716973,
+      "std_test_score": 0.0058254267
+    },
+    {
+      "max_depth": "8",
+      "min_samples_leaf": 10,
+      "mean_train_score": 0.9377121599,
+      "mean_test_score": 0.9124665841,
+      "std_test_score": 0.0009416807
+    },
+    {
+      "max_depth": "14",
+      "min_samples_leaf": 1,
+      "mean_train_score": 0.994380028,
+      "mean_test_score": 0.9121821915,
+      "std_test_score": 0.0044881138
+    },
+    {
+      "max_depth": "7",
+      "min_samples_leaf": 5,
+      "mean_train_score": 0.9316231924,
+      "mean_test_score": 0.9119407293,
+      "std_test_score": 0.0043665869
+    },
+    {
+      "max_depth": "8",
+      "min_samples_leaf": 2,
+      "mean_train_score": 0.945620036,
+      "mean_test_score": 0.9118619757,
+      "std_test_score": 0.001950475
+    },
+    {
+      "max_depth": "7",
+      "min_samples_leaf": 10,
+      "mean_train_score": 0.9291132656,
+      "mean_test_score": 0.9108627415,
+      "std_test_score": 0.0058886022
+    },
+    {
+      "max_depth": "7",
+      "min_samples_leaf": 2,
+      "mean_train_score": 0.933838553,
+      "mean_test_score": 0.9107665727,
+      "std_test_score": 0.0050864106
+    },
+    {
+      "max_depth": "7",
+      "min_samples_leaf": 1,
+      "mean_train_score": 0.9354232979,
+      "mean_test_score": 0.9107398707,
+      "std_test_score": 0.0048095908
+    },
+    {
+      "max_depth": "16",
+      "min_samples_leaf": 1,
+      "mean_train_score": 0.9970671379,
+      "mean_test_score": 0.9105707629,
+      "std_test_score": 0.005395321
+    },
+    {
+      "max_depth": "20",
+      "min_samples_leaf": 1,
+      "mean_train_score": 0.9991154138,
+      "mean_test_score": 0.9093841042,
+      "std_test_score": 0.0043885489
+    },
+    {
+      "max_depth": "16",
+      "min_samples_leaf": 2,
+      "mean_train_score": 0.9813032638,
+      "mean_test_score": 0.9092339916,
+      "std_test_score": 0.0063021376
+    },
+    {
+      "max_depth": "14",
+      "min_samples_leaf": 2,
+      "mean_train_score": 0.9801145097,
+      "mean_test_score": 0.9077217154,
+      "std_test_score": 0.0058945631
+    },
+    {
+      "max_depth": "None",
+      "min_samples_leaf": 1,
+      "mean_train_score": 1.0,
+      "mean_test_score": 0.9075034475,
+      "std_test_score": 0.0046067608
+    },
+    {
+      "max_depth": "6",
+      "min_samples_leaf": 20,
+      "mean_train_score": 0.9150957456,
+      "mean_test_score": 0.9069790097,
+      "std_test_score": 0.0076722901
+    },
+    {
+      "max_depth": "6",
+      "min_samples_leaf": 1,
+      "mean_train_score": 0.9215518905,
+      "mean_test_score": 0.9069346671,
+      "std_test_score": 0.0057583099
+    },
+    {
+      "max_depth": "20",
+      "min_samples_leaf": 2,
+      "mean_train_score": 0.9816190989,
+      "mean_test_score": 0.9066790097,
+      "std_test_score": 0.0045298694
+    },
+    {
+      "max_depth": "6",
+      "min_samples_leaf": 5,
+      "mean_train_score": 0.9192490954,
+      "mean_test_score": 0.906570526,
+      "std_test_score": 0.0061175444
+    },
+    {
+      "max_depth": "None",
+      "min_samples_leaf": 2,
+      "mean_train_score": 0.9816144208,
+      "mean_test_score": 0.9062891733,
+      "std_test_score": 0.0033553992
+    },
+    {
+      "max_depth": "6",
+      "min_samples_leaf": 10,
+      "mean_train_score": 0.9173357979,
+      "mean_test_score": 0.9054778809,
+      "std_test_score": 0.0065571303
+    },
+    {
+      "max_depth": "6",
+      "min_samples_leaf": 2,
+      "mean_train_score": 0.9207143647,
+      "mean_test_score": 0.9053193775,
+      "std_test_score": 0.0072651002
+    },
+    {
+      "max_depth": "5",
+      "min_samples_leaf": 20,
+      "mean_train_score": 0.8926191545,
+      "mean_test_score": 0.8848141888,
+      "std_test_score": 0.0028141089
+    },
+    {
+      "max_depth": "5",
+      "min_samples_leaf": 5,
+      "mean_train_score": 0.8953743414,
+      "mean_test_score": 0.8838557173,
+      "std_test_score": 0.0022239477
+    },
+    {
+      "max_depth": "5",
+      "min_samples_leaf": 1,
+      "mean_train_score": 0.8964888713,
+      "mean_test_score": 0.8837006159,
+      "std_test_score": 0.0017910362
+    },
+    {
+      "max_depth": "5",
+      "min_samples_leaf": 10,
+      "mean_train_score": 0.8942811549,
+      "mean_test_score": 0.8831337967,
+      "std_test_score": 0.0030695444
+    },
+    {
+      "max_depth": "5",
+      "min_samples_leaf": 2,
+      "mean_train_score": 0.8961254944,
+      "mean_test_score": 0.8828407313,
+      "std_test_score": 0.0020808785
+    },
+    {
+      "max_depth": "4",
+      "min_samples_leaf": 20,
+      "mean_train_score": 0.7612564157,
+      "mean_test_score": 0.7567641995,
+      "std_test_score": 0.0051074365
+    },
+    {
+      "max_depth": "4",
+      "min_samples_leaf": 1,
+      "mean_train_score": 0.7617728917,
+      "mean_test_score": 0.756384515,
+      "std_test_score": 0.0044164901
+    },
+    {
+      "max_depth": "4",
+      "min_samples_leaf": 5,
+      "mean_train_score": 0.7615563927,
+      "mean_test_score": 0.756139505,
+      "std_test_score": 0.0049555705
+    },
+    {
+      "max_depth": "4",
+      "min_samples_leaf": 2,
+      "mean_train_score": 0.7616602956,
+      "mean_test_score": 0.756139505,
+      "std_test_score": 0.0049555705
+    },
+    {
+      "max_depth": "4",
+      "min_samples_leaf": 10,
+      "mean_train_score": 0.7611994133,
+      "mean_test_score": 0.755892679,
+      "std_test_score": 0.0049318943
+    },
+    {
+      "max_depth": "3",
+      "min_samples_leaf": 1,
+      "mean_train_score": 0.5996857502,
+      "mean_test_score": 0.5972685936,
+      "std_test_score": 0.0043205151
+    },
+    {
+      "max_depth": "3",
+      "min_samples_leaf": 10,
+      "mean_train_score": 0.5996857502,
+      "mean_test_score": 0.5972685936,
+      "std_test_score": 0.0043205151
+    },
+    {
+      "max_depth": "3",
+      "min_samples_leaf": 5,
+      "mean_train_score": 0.5996857502,
+      "mean_test_score": 0.5972685936,
+      "std_test_score": 0.0043205151
+    },
+    {
+      "max_depth": "3",
+      "min_samples_leaf": 2,
+      "mean_train_score": 0.5996857502,
+      "mean_test_score": 0.5972685936,
+      "std_test_score": 0.0043205151
+    },
+    {
+      "max_depth": "3",
+      "min_samples_leaf": 20,
+      "mean_train_score": 0.5996857502,
+      "mean_test_score": 0.5972685936,
+      "std_test_score": 0.0043205151
+    },
+    {
+      "max_depth": "2",
+      "min_samples_leaf": 1,
+      "mean_train_score": 0.4553464264,
+      "mean_test_score": 0.4536380916,
+      "std_test_score": 0.0034370273
+    },
+    {
+      "max_depth": "2",
+      "min_samples_leaf": 2,
+      "mean_train_score": 0.4553464264,
+      "mean_test_score": 0.4536380916,
+      "std_test_score": 0.0034370273
+    },
+    {
+      "max_depth": "2",
+      "min_samples_leaf": 5,
+      "mean_train_score": 0.4553464264,
+      "mean_test_score": 0.4536380916,
+      "std_test_score": 0.0034370273
+    },
+    {
+      "max_depth": "2",
+      "min_samples_leaf": 10,
+      "mean_train_score": 0.4553464264,
+      "mean_test_score": 0.4536380916,
+      "std_test_score": 0.0034370273
+    },
+    {
+      "max_depth": "2",
+      "min_samples_leaf": 20,
+      "mean_train_score": 0.4553464264,
+      "mean_test_score": 0.4536380916,
+      "std_test_score": 0.0034370273
+    }
+  ],
+  "b1_dt_multiseed": [
+    {
+      "Skenario": "B1: DT-Default (tanpa batas)",
+      "Train Macro-F1": 1.0,
+      "Val Acc (mean)": 0.8928606598,
+      "Val Macro-F1 (mean)": 0.9083196869,
+      "Val Macro-F1 (std)": 0.0023068362,
+      "Gap F1 (Train-Val)": 0.0916803131,
+      "Waktu Latih (s)": 0.8556427454,
+      "Iterasi (mean)": null,
+      "Konvergen": "5/5",
+      "Δ vs Terbaik": -0.0090150073,
+      "p (vs terbaik)": 0.0009449701,
+      "Beda Nyata?": "ya"
+    },
+    {
+      "Skenario": "B1: DT (max_depth=10)",
+      "Train Macro-F1": 0.9710189623,
+      "Val Acc (mean)": 0.9022156573,
+      "Val Macro-F1 (mean)": 0.9168691428,
+      "Val Macro-F1 (std)": 0.0015209103,
+      "Gap F1 (Train-Val)": 0.0541498195,
+      "Waktu Latih (s)": 0.5643791602,
+      "Iterasi (mean)": null,
+      "Konvergen": "5/5",
+      "Δ vs Terbaik": -0.0004655514,
+      "p (vs terbaik)": 0.5312827294,
+      "Beda Nyata?": "tidak"
+    },
+    {
+      "Skenario": "B1: DT-Tuned (depth=14, leaf=20)",
+      "Train Macro-F1": 0.9385494809,
+      "Val Acc (mean)": 0.9064500246,
+      "Val Macro-F1 (mean)": 0.9173346942,
+      "Val Macro-F1 (std)": 0.0,
+      "Gap F1 (Train-Val)": 0.0212147867,
+      "Waktu Latih (s)": 0.3558161568,
+      "Iterasi (mean)": null,
+      "Konvergen": "5/5",
+      "Δ vs Terbaik": 0.0,
+      "p (vs terbaik)": null,
+      "Beda Nyata?": "terbaik"
+    }
+  ],
+  "e1_hidden_layers": [
+    {
+      "Skenario": "E1: (32,) [775 param]",
+      "Train Macro-F1": 0.9521487091,
+      "Val Acc (mean)": 0.9288035451,
+      "Val Macro-F1 (mean)": 0.9382120454,
+      "Val Macro-F1 (std)": 0.0016817091,
+      "Gap F1 (Train-Val)": 0.0139366637,
+      "Waktu Latih (s)": 14.6104703172,
+      "Iterasi (mean)": 313.0,
+      "Konvergen": "5/5",
+      "Δ vs Terbaik": 0.0,
+      "p (vs terbaik)": null,
+      "Beda Nyata?": "terbaik"
+    },
+    {
+      "Skenario": "E1: (128,) [3079 param]",
+      "Train Macro-F1": 0.9586064171,
+      "Val Acc (mean)": 0.9265386509,
+      "Val Macro-F1 (mean)": 0.9364888553,
+      "Val Macro-F1 (std)": 0.0020353939,
+      "Gap F1 (Train-Val)": 0.0221175618,
+      "Waktu Latih (s)": 22.407285554,
+      "Iterasi (mean)": 291.4,
+      "Konvergen": "5/5",
+      "Δ vs Terbaik": -0.0017231901,
+      "p (vs terbaik)": 0.0933637354,
+      "Beda Nyata?": "tidak"
+    },
+    {
+      "Skenario": "E1: (64, 32) [3399 param]",
+      "Train Macro-F1": 0.9610785858,
+      "Val Acc (mean)": 0.9243722304,
+      "Val Macro-F1 (mean)": 0.9353317426,
+      "Val Macro-F1 (std)": 0.0016965124,
+      "Gap F1 (Train-Val)": 0.0257468432,
+      "Waktu Latih (s)": 21.5202055962,
+      "Iterasi (mean)": 271.2,
+      "Konvergen": "5/5",
+      "Δ vs Terbaik": -0.0028803027,
+      "p (vs terbaik)": 0.087051893,
+      "Beda Nyata?": "tidak"
+    },
+    {
+      "Skenario": "E1: (256, 128, 64) [45959 param]",
+      "Train Macro-F1": 0.9874410467,
+      "Val Acc (mean)": 0.9183653373,
+      "Val Macro-F1 (mean)": 0.9316583677,
+      "Val Macro-F1 (std)": 0.0011030871,
+      "Gap F1 (Train-Val)": 0.0557826789,
+      "Waktu Latih (s)": 86.3022426226,
+      "Iterasi (mean)": 235.2,
+      "Konvergen": "5/5",
+      "Δ vs Terbaik": -0.0065536776,
+      "p (vs terbaik)": 0.0011210527,
+      "Beda Nyata?": "ya"
+    }
+  ],
+  "e2a_learning_rate": [
+    {
+      "Skenario": "E2a: (32,) lr=0.0001",
+      "Train Macro-F1": 0.9417682419,
+      "Val Acc (mean)": 0.9251600197,
+      "Val Macro-F1 (mean)": 0.9344535874,
+      "Val Macro-F1 (std)": 0.0016612301,
+      "Gap F1 (Train-Val)": 0.0073146546,
+      "Waktu Latih (s)": 14.5733278606,
+      "Iterasi (mean)": 328.6,
+      "Konvergen": "5/5",
+      "Δ vs Terbaik": -0.003758458,
+      "p (vs terbaik)": 0.0199240052,
+      "Beda Nyata?": "ya"
+    },
+    {
+      "Skenario": "E2a: (32,) lr=0.001",
+      "Train Macro-F1": 0.9521487091,
+      "Val Acc (mean)": 0.9288035451,
+      "Val Macro-F1 (mean)": 0.9382120454,
+      "Val Macro-F1 (std)": 0.0016817091,
+      "Gap F1 (Train-Val)": 0.0139366637,
+      "Waktu Latih (s)": 13.9435870578,
+      "Iterasi (mean)": 313.0,
+      "Konvergen": "5/5",
+      "Δ vs Terbaik": 0.0,
+      "p (vs terbaik)": null,
+      "Beda Nyata?": "terbaik"
+    },
+    {
+      "Skenario": "E2a: (32,) lr=0.01",
+      "Train Macro-F1": 0.9507006042,
+      "Val Acc (mean)": 0.9251600197,
+      "Val Macro-F1 (mean)": 0.9354360268,
+      "Val Macro-F1 (std)": 0.0015017582,
+      "Gap F1 (Train-Val)": 0.0152645773,
+      "Waktu Latih (s)": 5.8367190744,
+      "Iterasi (mean)": 79.6,
+      "Konvergen": "5/5",
+      "Δ vs Terbaik": -0.0027760185,
+      "p (vs terbaik)": 0.0491343814,
+      "Beda Nyata?": "ya"
+    }
+  ],
+  "e2b_alpha": [
+    {
+      "Skenario": "E2b: (32,) lr=0.001 alpha=0.0001",
+      "Train Macro-F1": 0.9521487091,
+      "Val Acc (mean)": 0.9288035451,
+      "Val Macro-F1 (mean)": 0.9382120454,
+      "Val Macro-F1 (std)": 0.0016817091,
+      "Gap F1 (Train-Val)": 0.0139366637,
+      "Waktu Latih (s)": 17.7880569148,
+      "Iterasi (mean)": 313.0,
+      "Konvergen": "5/5",
+      "Δ vs Terbaik": -0.0003194965,
+      "p (vs terbaik)": 0.7027416092,
+      "Beda Nyata?": "tidak"
+    },
+    {
+      "Skenario": "E2b: (32,) lr=0.001 alpha=0.01",
+      "Train Macro-F1": 0.9510206569,
+      "Val Acc (mean)": 0.9291974397,
+      "Val Macro-F1 (mean)": 0.9385315418,
+      "Val Macro-F1 (std)": 0.0004003641,
+      "Gap F1 (Train-Val)": 0.0124891151,
+      "Waktu Latih (s)": 11.7063637372,
+      "Iterasi (mean)": 268.0,
+      "Konvergen": "5/5",
+      "Δ vs Terbaik": 0.0,
+      "p (vs terbaik)": null,
+      "Beda Nyata?": "terbaik"
+    },
+    {
+      "Skenario": "E2b: (32,) lr=0.001 alpha=0.1",
+      "Train Macro-F1": 0.9473173558,
+      "Val Acc (mean)": 0.9291974397,
+      "Val Macro-F1 (mean)": 0.9380802052,
+      "Val Macro-F1 (std)": 0.0008726191,
+      "Gap F1 (Train-Val)": 0.0092371506,
+      "Waktu Latih (s)": 8.8957650808,
+      "Iterasi (mean)": 194.4,
+      "Konvergen": "5/5",
+      "Δ vs Terbaik": -0.0004513366,
+      "p (vs terbaik)": 0.3538351921,
+      "Beda Nyata?": "tidak"
+    },
+    {
+      "Skenario": "E2b: (32,) lr=0.001 alpha=1.0",
+      "Train Macro-F1": 0.9399503433,
+      "Val Acc (mean)": 0.9208271787,
+      "Val Macro-F1 (mean)": 0.9296544393,
+      "Val Macro-F1 (std)": 0.0023641016,
+      "Gap F1 (Train-Val)": 0.010295904,
+      "Waktu Latih (s)": 8.5962226748,
+      "Iterasi (mean)": 210.6,
+      "Konvergen": "5/5",
+      "Δ vs Terbaik": -0.0088771025,
+      "p (vs terbaik)": 0.0013386713,
+      "Beda Nyata?": "ya"
+    }
+  ],
+  "a1_no_scaling": [
+    {
+      "Skenario": "A1: (32,) lr=0.001 alpha=0.01 TANPA scaling",
+      "Train Macro-F1": 0.3332505386,
+      "Val Acc (mean)": 0.4196947317,
+      "Val Macro-F1 (mean)": 0.3317854853,
+      "Val Macro-F1 (std)": 0.0710681441,
+      "Gap F1 (Train-Val)": 0.0014650533,
+      "Waktu Latih (s)": 2.3875235426,
+      "Iterasi (mean)": 48.6,
+      "Konvergen": "5/5",
+      "Δ vs Terbaik": 0.0,
+      "p (vs terbaik)": null,
+      "Beda Nyata?": "terbaik"
+    }
+  ],
+  "e3_smote": [
+    {
+      "Skenario": "E3: MLP bertahap (tanpa SMOTE)",
+      "Train Macro-F1": 0.9510206569,
+      "Val Acc (mean)": 0.9291974397,
+      "Val Macro-F1 (mean)": 0.9385315418,
+      "Val Macro-F1 (std)": 0.0004003641,
+      "Gap F1 (Train-Val)": 0.0124891151,
+      "Waktu Latih (s)": 11.6775493478,
+      "Iterasi (mean)": 268.0,
+      "Konvergen": "5/5",
+      "Δ vs Terbaik": -0.0003786005,
+      "p (vs terbaik)": 0.6158166227,
+      "Beda Nyata?": "tidak"
+    },
+    {
+      "Skenario": "E3: MLP bertahap + SMOTE",
+      "Train Macro-F1": 0.9515463429,
+      "Val Acc (mean)": 0.9290004924,
+      "Val Macro-F1 (mean)": 0.9389101423,
+      "Val Macro-F1 (std)": 0.0018030718,
+      "Gap F1 (Train-Val)": 0.0126362006,
+      "Waktu Latih (s)": 18.9531804412,
+      "Iterasi (mean)": 236.2,
+      "Konvergen": "5/5",
+      "Δ vs Terbaik": 0.0,
+      "p (vs terbaik)": null,
+      "Beda Nyata?": "terbaik"
+    },
+    {
+      "Skenario": "E3: DT-Tuned (tanpa SMOTE)",
+      "Train Macro-F1": 0.9385494809,
+      "Val Acc (mean)": 0.9064500246,
+      "Val Macro-F1 (mean)": 0.9173346942,
+      "Val Macro-F1 (std)": 0.0,
+      "Gap F1 (Train-Val)": 0.0212147867,
+      "Waktu Latih (s)": 0.369928352,
+      "Iterasi (mean)": null,
+      "Konvergen": "5/5",
+      "Δ vs Terbaik": -0.0215754481,
+      "p (vs terbaik)": 1.15982e-05,
+      "Beda Nyata?": "ya"
+    },
+    {
+      "Skenario": "E3: DT-Tuned + SMOTE",
+      "Train Macro-F1": 0.9425577057,
+      "Val Acc (mean)": 0.9042836041,
+      "Val Macro-F1 (mean)": 0.9163004272,
+      "Val Macro-F1 (std)": 0.0039086678,
+      "Gap F1 (Train-Val)": 0.0262572784,
+      "Waktu Latih (s)": 0.7644092818,
+      "Iterasi (mean)": null,
+      "Konvergen": "5/5",
+      "Δ vs Terbaik": -0.0226097151,
+      "p (vs terbaik)": 0.0001387401,
+      "Beda Nyata?": "ya"
+    }
+  ],
+  "e3_per_class_f1": [
+    {
+      "Kelas": "BARBUNYA",
+      "Support (Val)": 199,
+      "F1 MLP tanpa SMOTE (mean)": 0.9121016675,
+      "F1 MLP + SMOTE (mean)": 0.915869312,
+      "Delta": 0.0037676445
+    },
+    {
+      "Kelas": "BOMBAY",
+      "Support (Val)": 78,
+      "F1 MLP tanpa SMOTE (mean)": 1.0,
+      "F1 MLP + SMOTE (mean)": 0.9987096774,
+      "Delta": -0.0012903226
+    },
+    {
+      "Kelas": "CALI",
+      "Support (Val)": 244,
+      "F1 MLP tanpa SMOTE (mean)": 0.9423700512,
+      "F1 MLP + SMOTE (mean)": 0.9429873616,
+      "Delta": 0.0006173104
+    },
+    {
+      "Kelas": "DERMASON",
+      "Support (Val)": 532,
+      "F1 MLP tanpa SMOTE (mean)": 0.9280626451,
+      "F1 MLP + SMOTE (mean)": 0.9249852027,
+      "Delta": -0.0030774424
+    },
+    {
+      "Kelas": "HOROZ",
+      "Support (Val)": 279,
+      "F1 MLP tanpa SMOTE (mean)": 0.9561726227,
+      "F1 MLP + SMOTE (mean)": 0.9591906399,
+      "Delta": 0.0030180172
+    },
+    {
+      "Kelas": "SEKER",
+      "Support (Val)": 304,
+      "F1 MLP tanpa SMOTE (mean)": 0.9465481758,
+      "F1 MLP + SMOTE (mean)": 0.9465899899,
+      "Delta": 4.18141e-05
+    },
+    {
+      "Kelas": "SIRA",
+      "Support (Val)": 395,
+      "F1 MLP tanpa SMOTE (mean)": 0.8844656304,
+      "F1 MLP + SMOTE (mean)": 0.8840388129,
+      "Delta": -0.0004268175
+    }
+  ],
+  "r6_cv_grid_search": [
+    {
+      "hidden": "(32,)",
+      "alpha": 0.001,
+      "SMOTE": "tidak",
+      "CV Train F1": 0.9534311933,
+      "CV Macro-F1": 0.9468449632,
+      "CV Std": 0.0030194437,
+      "Waktu/fold (s)": 13.531412077
+    },
+    {
+      "hidden": "(32,)",
+      "alpha": 0.01,
+      "SMOTE": "tidak",
+      "CV Train F1": 0.9525199795,
+      "CV Macro-F1": 0.9466739731,
+      "CV Std": 0.0032309635,
+      "Waktu/fold (s)": 12.6933135033
+    },
+    {
+      "hidden": "(64,)",
+      "alpha": 0.001,
+      "SMOTE": "tidak",
+      "CV Train F1": 0.9579445445,
+      "CV Macro-F1": 0.9463316725,
+      "CV Std": 0.0022306274,
+      "Waktu/fold (s)": 17.140328598
+    },
+    {
+      "hidden": "(64,)",
+      "alpha": 0.01,
+      "SMOTE": "tidak",
+      "CV Train F1": 0.9563320355,
+      "CV Macro-F1": 0.9459875406,
+      "CV Std": 0.0041507018,
+      "Waktu/fold (s)": 14.6760678768
+    },
+    {
+      "hidden": "(128,)",
+      "alpha": 0.01,
+      "SMOTE": "tidak",
+      "CV Train F1": 0.956726006,
+      "CV Macro-F1": 0.9459718088,
+      "CV Std": 0.0049413519,
+      "Waktu/fold (s)": 13.1434754848
+    },
+    {
+      "hidden": "(128,)",
+      "alpha": 0.001,
+      "SMOTE": "tidak",
+      "CV Train F1": 0.9606621648,
+      "CV Macro-F1": 0.9455143907,
+      "CV Std": 0.0028576765,
+      "Waktu/fold (s)": 25.0699518204
+    },
+    {
+      "hidden": "(128,)",
+      "alpha": 0.1,
+      "SMOTE": "tidak",
+      "CV Train F1": 0.9514744284,
+      "CV Macro-F1": 0.9449277822,
+      "CV Std": 0.003189405,
+      "Waktu/fold (s)": 8.929235363
+    },
+    {
+      "hidden": "(64,)",
+      "alpha": 0.01,
+      "SMOTE": "ya",
+      "CV Train F1": 0.9562026127,
+      "CV Macro-F1": 0.9444475231,
+      "CV Std": 0.0037658604,
+      "Waktu/fold (s)": 20.1631217003
+    },
+    {
+      "hidden": "(64, 32)",
+      "alpha": 0.1,
+      "SMOTE": "tidak",
+      "CV Train F1": 0.9537860265,
+      "CV Macro-F1": 0.9443028299,
+      "CV Std": 0.0023360646,
+      "Waktu/fold (s)": 10.5059411049
+    },
+    {
+      "hidden": "(128,)",
+      "alpha": 0.01,
+      "SMOTE": "ya",
+      "CV Train F1": 0.9583091714,
+      "CV Macro-F1": 0.9442754778,
+      "CV Std": 0.0031477747,
+      "Waktu/fold (s)": 24.8851423264
+    },
+    {
+      "hidden": "(64,)",
+      "alpha": 0.1,
+      "SMOTE": "tidak",
+      "CV Train F1": 0.9491855634,
+      "CV Macro-F1": 0.944131004,
+      "CV Std": 0.0025986581,
+      "Waktu/fold (s)": 7.5154605389
+    },
+    {
+      "hidden": "(32,)",
+      "alpha": 0.01,
+      "SMOTE": "ya",
+      "CV Train F1": 0.9520138636,
+      "CV Macro-F1": 0.9438138284,
+      "CV Std": 0.003282236,
+      "Waktu/fold (s)": 16.6418423176
+    },
+    {
+      "hidden": "(64, 32)",
+      "alpha": 0.1,
+      "SMOTE": "ya",
+      "CV Train F1": 0.9528466174,
+      "CV Macro-F1": 0.943764477,
+      "CV Std": 0.0032062742,
+      "Waktu/fold (s)": 17.3090317249
+    },
+    {
+      "hidden": "(64, 32)",
+      "alpha": 0.01,
+      "SMOTE": "tidak",
+      "CV Train F1": 0.9583882998,
+      "CV Macro-F1": 0.9434378615,
+      "CV Std": 0.0026712245,
+      "Waktu/fold (s)": 12.8161167145
+    },
+    {
+      "hidden": "(32,)",
+      "alpha": 0.1,
+      "SMOTE": "tidak",
+      "CV Train F1": 0.9468208074,
+      "CV Macro-F1": 0.9431458717,
+      "CV Std": 0.0017917798,
+      "Waktu/fold (s)": 6.8320486069
+    },
+    {
+      "hidden": "(128,)",
+      "alpha": 0.001,
+      "SMOTE": "ya",
+      "CV Train F1": 0.9632155985,
+      "CV Macro-F1": 0.9431031918,
+      "CV Std": 0.0025479702,
+      "Waktu/fold (s)": 39.5514803886
+    },
+    {
+      "hidden": "(64, 32)",
+      "alpha": 0.001,
+      "SMOTE": "tidak",
+      "CV Train F1": 0.9604543837,
+      "CV Macro-F1": 0.9429646132,
+      "CV Std": 0.0022718987,
+      "Waktu/fold (s)": 14.5588507175
+    },
+    {
+      "hidden": "(32,)",
+      "alpha": 0.001,
+      "SMOTE": "ya",
+      "CV Train F1": 0.9522542344,
+      "CV Macro-F1": 0.942853102,
+      "CV Std": 0.0049283663,
+      "Waktu/fold (s)": 18.1219780445
+    },
+    {
+      "hidden": "(64,)",
+      "alpha": 0.001,
+      "SMOTE": "ya",
+      "CV Train F1": 0.9576273337,
+      "CV Macro-F1": 0.9428362627,
+      "CV Std": 0.0045051121,
+      "Waktu/fold (s)": 21.8978626251
+    },
+    {
+      "hidden": "(128,)",
+      "alpha": 0.1,
+      "SMOTE": "ya",
+      "CV Train F1": 0.9498511706,
+      "CV Macro-F1": 0.9424363179,
+      "CV Std": 0.0032000581,
+      "Waktu/fold (s)": 13.812901783
+    },
+    {
+      "hidden": "(32,)",
+      "alpha": 0.1,
+      "SMOTE": "ya",
+      "CV Train F1": 0.9484992991,
+      "CV Macro-F1": 0.9424326462,
+      "CV Std": 0.0016919277,
+      "Waktu/fold (s)": 14.1382521629
+    },
+    {
+      "hidden": "(64,)",
+      "alpha": 0.1,
+      "SMOTE": "ya",
+      "CV Train F1": 0.9493256916,
+      "CV Macro-F1": 0.9420369063,
+      "CV Std": 0.0022779915,
+      "Waktu/fold (s)": 12.7596206665
+    },
+    {
+      "hidden": "(64, 32)",
+      "alpha": 0.01,
+      "SMOTE": "ya",
+      "CV Train F1": 0.9647467006,
+      "CV Macro-F1": 0.9420310888,
+      "CV Std": 0.004779145,
+      "Waktu/fold (s)": 30.5737293243
+    },
+    {
+      "hidden": "(64, 32)",
+      "alpha": 0.001,
+      "SMOTE": "ya",
+      "CV Train F1": 0.9670216013,
+      "CV Macro-F1": 0.9412969238,
+      "CV Std": 0.0047793718,
+      "Waktu/fold (s)": 38.022977066
+    }
+  ],
+  "final_model_selection": [
+    {
+      "Skenario": "C1: MLP bertahap (E1→E2→E3)",
+      "Val Acc (mean)": 0.9290004924,
+      "Val Macro-F1 (mean)": 0.9389101423,
+      "Val Macro-F1 (std)": 0.0018030718,
+      "Waktu Latih (s)": 19.1632928576
+    },
+    {
+      "Skenario": "C2: MLP terbaik CV-grid",
+      "Val Acc (mean)": 0.9284096504,
+      "Val Macro-F1 (mean)": 0.9382483895,
+      "Val Macro-F1 (std)": 0.0016904433,
+      "Waktu Latih (s)": 14.341190361
+    },
+    {
+      "Skenario": "C3: CV-grid + lr=0.003",
+      "Val Acc (mean)": 0.9277203348,
+      "Val Macro-F1 (mean)": 0.9384349444,
+      "Val Macro-F1 (std)": 0.0016638737,
+      "Waktu Latih (s)": 7.4803726708
+    },
+    {
+      "Skenario": "C4: CV-grid + tanh",
+      "Val Acc (mean)": 0.9297882816,
+      "Val Macro-F1 (mean)": 0.9391021511,
+      "Val Macro-F1 (std)": 0.0015517295,
+      "Waktu Latih (s)": 19.19055581
+    },
+    {
+      "Skenario": "C5: CV-grid + early stopping",
+      "Val Acc (mean)": 0.9194485475,
+      "Val Macro-F1 (mean)": 0.9290683542,
+      "Val Macro-F1 (std)": 0.0022272877,
+      "Waktu Latih (s)": 1.779143356
+    },
+    {
+      "Skenario": "C6: CV-grid + PowerTransformer (R12)",
+      "Val Acc (mean)": 0.9276218612,
+      "Val Macro-F1 (mean)": 0.9381260136,
+      "Val Macro-F1 (std)": 0.0017417003,
+      "Waktu Latih (s)": 12.508144109
+    },
+    {
+      "Skenario": "C7: Ensemble 5×(C4) (R11)",
+      "Val Acc (mean)": 0.9315608075,
+      "Val Macro-F1 (mean)": 0.9407327104,
+      "Val Macro-F1 (std)": null,
+      "Waktu Latih (s)": 48.545690644
+    }
+  ],
+  "final_candidates_multiseed": [
+    {
+      "Skenario": "C1: MLP bertahap (E1→E2→E3)",
+      "Train Macro-F1": 0.9515463429,
+      "Val Acc (mean)": 0.9290004924,
+      "Val Macro-F1 (mean)": 0.9389101423,
+      "Val Macro-F1 (std)": 0.0018030718,
+      "Gap F1 (Train-Val)": 0.0126362006,
+      "Waktu Latih (s)": 19.1632928576,
+      "Iterasi (mean)": 236.2,
+      "Konvergen": "5/5",
+      "Δ vs Terbaik": -0.0001920087,
+      "p (vs terbaik)": 0.7817502467,
+      "Beda Nyata?": "tidak"
+    },
+    {
+      "Skenario": "C2: MLP terbaik CV-grid",
+      "Train Macro-F1": 0.9521685539,
+      "Val Acc (mean)": 0.9284096504,
+      "Val Macro-F1 (mean)": 0.9382483895,
+      "Val Macro-F1 (std)": 0.0016904433,
+      "Gap F1 (Train-Val)": 0.0139201644,
+      "Waktu Latih (s)": 14.341190361,
+      "Iterasi (mean)": 311.6,
+      "Konvergen": "5/5",
+      "Δ vs Terbaik": -0.0008537616,
+      "p (vs terbaik)": 0.3424244922,
+      "Beda Nyata?": "tidak"
+    },
+    {
+      "Skenario": "C3: CV-grid + lr=0.003",
+      "Train Macro-F1": 0.953480686,
+      "Val Acc (mean)": 0.9277203348,
+      "Val Macro-F1 (mean)": 0.9384349444,
+      "Val Macro-F1 (std)": 0.0016638737,
+      "Gap F1 (Train-Val)": 0.0150457416,
+      "Waktu Latih (s)": 7.4803726708,
+      "Iterasi (mean)": 161.0,
+      "Konvergen": "5/5",
+      "Δ vs Terbaik": -0.0006672067,
+      "p (vs terbaik)": 0.2332795727,
+      "Beda Nyata?": "tidak"
+    },
+    {
+      "Skenario": "C4: CV-grid + tanh",
+      "Train Macro-F1": 0.9532494484,
+      "Val Acc (mean)": 0.9297882816,
+      "Val Macro-F1 (mean)": 0.9391021511,
+      "Val Macro-F1 (std)": 0.0015517295,
+      "Gap F1 (Train-Val)": 0.0141472973,
+      "Waktu Latih (s)": 19.19055581,
+      "Iterasi (mean)": 403.0,
+      "Konvergen": "5/5",
+      "Δ vs Terbaik": 0.0,
+      "p (vs terbaik)": null,
+      "Beda Nyata?": "terbaik"
+    },
+    {
+      "Skenario": "C5: CV-grid + early stopping",
+      "Train Macro-F1": 0.9393483016,
+      "Val Acc (mean)": 0.9194485475,
+      "Val Macro-F1 (mean)": 0.9290683542,
+      "Val Macro-F1 (std)": 0.0022272877,
+      "Gap F1 (Train-Val)": 0.0102799474,
+      "Waktu Latih (s)": 1.779143356,
+      "Iterasi (mean)": 39.0,
+      "Konvergen": "5/5",
+      "Δ vs Terbaik": -0.0100337969,
+      "p (vs terbaik)": 0.0005974274,
+      "Beda Nyata?": "ya"
+    },
+    {
+      "Skenario": "C6: CV-grid + PowerTransformer (R12)",
+      "Train Macro-F1": 0.9513946566,
+      "Val Acc (mean)": 0.9276218612,
+      "Val Macro-F1 (mean)": 0.9381260136,
+      "Val Macro-F1 (std)": 0.0017417003,
+      "Gap F1 (Train-Val)": 0.013268643,
+      "Waktu Latih (s)": 12.508144109,
+      "Iterasi (mean)": 275.4,
+      "Konvergen": "5/5",
+      "Δ vs Terbaik": -0.0009761375,
+      "p (vs terbaik)": 0.4769950816,
+      "Beda Nyata?": "tidak"
+    }
+  ],
+  "selection": {
+    "mlp_sequential_spec": "{'hidden': (32,), 'lr': 0.001, 'alpha': 0.01, 'smote': True}",
+    "cv_best_spec": "{'hidden': (32,), 'alpha': 0.001, 'lr': 0.001, 'smote': False}",
+    "best_single": "C4: CV-grid + tanh",
+    "best_single_spec": "{'hidden': (32,), 'alpha': 0.001, 'lr': 0.001, 'smote': False, 'activation': 'tanh'}",
+    "best_single_val_f1": 0.9391021510622275,
+    "ensemble_val_f1": 0.9407327103576654,
+    "final_model": "Ensemble 5×MLP {'hidden': (32,), 'alpha': 0.001, 'lr': 0.001, 'smote': False, 'activation': 'tanh'}",
+    "final_is_ensemble": true,
+    "final_dt": "B1: DT-Tuned (depth=14, leaf=20)",
+    "final_dt_spec": "{'kind': 'dt', 'max_depth': 14, 'min_samples_leaf': 20}"
+  },
+  "r9_loss_curve_diagnostics": [
+    {
+      "Konfigurasi": "Model tunggal final",
+      "Epoch min Val Loss": 200,
+      "Val Loss min": 0.2061009241,
+      "Val Loss @ epoch 200": 0.2061009241,
+      "Train Loss @ epoch 200": 0.166890765,
+      "Kenaikan Val Loss setelah minimum": 0.0,
+      "Epoch berhenti fit()": 318
+    },
+    {
+      "Konfigurasi": "Kecil (32,) α=1e-4",
+      "Epoch min Val Loss": 180,
+      "Val Loss min": 0.2001235771,
+      "Val Loss @ epoch 200": 0.2002169361,
+      "Train Loss @ epoch 200": 0.1622623846,
+      "Kenaikan Val Loss setelah minimum": 9.3359e-05,
+      "Epoch berhenti fit()": 335
+    },
+    {
+      "Konfigurasi": "Besar (256,128,64) α=1e-4",
+      "Epoch min Val Loss": 4,
+      "Val Loss min": 0.2135058833,
+      "Val Loss @ epoch 200": 0.4427879184,
+      "Train Loss @ epoch 200": 0.0619282068,
+      "Kenaikan Val Loss setelah minimum": 0.229282035,
+      "Epoch berhenti fit()": 240
+    }
+  ],
+  "learning_curve": [
+    {
+      "train_size": 1516,
+      "train_f1": 0.9545266288,
+      "cv_f1": 0.9367072455,
+      "cv_std": 0.0022785445
+    },
+    {
+      "train_size": 3033,
+      "train_f1": 0.9528185765,
+      "cv_f1": 0.9408515529,
+      "cv_std": 0.0033779426
+    },
+    {
+      "train_size": 4550,
+      "train_f1": 0.9546264206,
+      "cv_f1": 0.9438721556,
+      "cv_std": 0.0044621255
+    },
+    {
+      "train_size": 6067,
+      "train_f1": 0.9543768763,
+      "cv_f1": 0.9442641212,
+      "cv_std": 0.0031141973
+    },
+    {
+      "train_size": 7584,
+      "train_f1": 0.9541424464,
+      "cv_f1": 0.94402365,
+      "cv_std": 0.0028083139
+    }
+  ],
+  "test_results": [
+    {
+      "Model": "MLP FINAL: Ensemble 5×MLP {'hidden': (32,), 'alpha': 0.001, 'lr': 0.001, 'smote': False, 'activation': 'tanh'}",
+      "Peran": "utama",
+      "Test Accuracy": 0.9251968504,
+      "Test Macro-F1": 0.9388187912,
+      "Waktu Latih (s)": 48.545690644,
+      "Inferensi (ms/1000 sampel)": 9.2659581694
+    },
+    {
+      "Model": "Baseline DT FINAL: B1: DT-Tuned (depth=14, leaf=20)",
+      "Peran": "utama",
+      "Test Accuracy": 0.9005905512,
+      "Test Macro-F1": 0.9116036907,
+      "Waktu Latih (s)": 0.268576383,
+      "Inferensi (ms/1000 sampel)": 0.7187864172
+    },
+    {
+      "Model": "Sensitivitas R15: MLP final dilatih Train+Val",
+      "Peran": "sensitivitas",
+      "Test Accuracy": 0.9242125984,
+      "Test Macro-F1": 0.9374415265,
+      "Waktu Latih (s)": 48.074975298,
+      "Inferensi (ms/1000 sampel)": 8.9832170277
+    }
+  ],
+  "test_bootstrap_ci": [
+    {
+      "Metrik": "Accuracy MLP",
+      "Nilai": 0.9251968504,
+      "CI 2.5%": 0.9138779528,
+      "CI 97.5%": 0.937007874
+    },
+    {
+      "Metrik": "Accuracy DT",
+      "Nilai": 0.9005905512,
+      "CI 2.5%": 0.8882750984,
+      "CI 97.5%": 0.9128937008
+    },
+    {
+      "Metrik": "Macro-F1 MLP",
+      "Nilai": 0.9388187912,
+      "CI 2.5%": 0.9287254308,
+      "CI 97.5%": 0.9483516534
+    },
+    {
+      "Metrik": "Macro-F1 DT",
+      "Nilai": 0.9116036907,
+      "CI 2.5%": 0.8990268651,
+      "CI 97.5%": 0.9234696974
+    },
+    {
+      "Metrik": "Δ Accuracy (MLP−DT)",
+      "Nilai": 0.0246062992,
+      "CI 2.5%": 0.0152559055,
+      "CI 97.5%": 0.0344488189
+    },
+    {
+      "Metrik": "Δ Macro-F1 (MLP−DT)",
+      "Nilai": 0.0272151006,
+      "CI 2.5%": 0.0172680991,
+      "CI 97.5%": 0.0374018879
+    }
+  ],
+  "mcnemar": {
+    "mlp_right_dt_wrong": 82,
+    "mlp_wrong_dt_right": 32,
+    "p_value": 3.1385246161595734e-06
+  },
+  "classification_report_mlp": {
+    "BARBUNYA": {
+      "precision": 0.9444444444444444,
+      "recall": 0.9444444444444444,
+      "f1-score": 0.9444444444444444,
+      "support": 198.0
+    },
+    "BOMBAY": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 78.0
+    },
+    "CALI": {
+      "precision": 0.950207468879668,
+      "recall": 0.9346938775510204,
+      "f1-score": 0.9423868312757202,
+      "support": 245.0
+    },
+    "DERMASON": {
+      "precision": 0.9147727272727273,
+      "recall": 0.9078947368421053,
+      "f1-score": 0.9113207547169812,
+      "support": 532.0
+    },
+    "HOROZ": {
+      "precision": 0.9434628975265018,
+      "recall": 0.956989247311828,
+      "f1-score": 0.9501779359430605,
+      "support": 279.0
+    },
+    "SEKER": {
+      "precision": 0.9511400651465798,
+      "recall": 0.9605263157894737,
+      "f1-score": 0.955810147299509,
+      "support": 304.0
+    },
+    "SIRA": {
+      "precision": 0.8664987405541562,
+      "recall": 0.8686868686868687,
+      "f1-score": 0.8675914249684742,
+      "support": 396.0
+    },
+    "accuracy": 0.9251968503937008,
+    "macro avg": {
+      "precision": 0.9386466205462968,
+      "recall": 0.9390336415179629,
+      "f1-score": 0.9388187912354559,
+      "support": 2032.0
+    },
+    "weighted avg": {
+      "precision": 0.9251801920563532,
+      "recall": 0.9251968503937008,
+      "f1-score": 0.9251671005741465,
+      "support": 2032.0
+    }
+  },
+  "classification_report_dt": {
+    "BARBUNYA": {
+      "precision": 0.90625,
+      "recall": 0.8787878787878788,
+      "f1-score": 0.8923076923076924,
+      "support": 198.0
+    },
+    "BOMBAY": {
+      "precision": 1.0,
+      "recall": 0.9743589743589743,
+      "f1-score": 0.987012987012987,
+      "support": 78.0
+    },
+    "CALI": {
+      "precision": 0.8870967741935484,
+      "recall": 0.8979591836734694,
+      "f1-score": 0.8924949290060852,
+      "support": 245.0
+    },
+    "DERMASON": {
+      "precision": 0.8933823529411765,
+      "recall": 0.9135338345864662,
+      "f1-score": 0.9033457249070632,
+      "support": 532.0
+    },
+    "HOROZ": {
+      "precision": 0.9314079422382672,
+      "recall": 0.9247311827956989,
+      "f1-score": 0.9280575539568345,
+      "support": 279.0
+    },
+    "SEKER": {
+      "precision": 0.9315960912052117,
+      "recall": 0.9407894736842105,
+      "f1-score": 0.9361702127659575,
+      "support": 304.0
+    },
+    "SIRA": {
+      "precision": 0.8505154639175257,
+      "recall": 0.8333333333333334,
+      "f1-score": 0.8418367346938775,
+      "support": 396.0
+    },
+    "accuracy": 0.9005905511811023,
+    "macro avg": {
+      "precision": 0.9143212320708186,
+      "recall": 0.9090705516028617,
+      "f1-score": 0.9116036906643566,
+      "support": 2032.0
+    },
+    "weighted avg": {
+      "precision": 0.9005550062816566,
+      "recall": 0.9005905511811023,
+      "f1-score": 0.9004902896134684,
+      "support": 2032.0
+    }
+  },
+  "confusion_matrix_mlp": [
+    [
+      187,
+      0,
+      3,
+      0,
+      1,
+      5,
+      2
+    ],
+    [
+      0,
+      78,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      9,
+      0,
+      229,
+      0,
+      5,
+      0,
+      2
+    ],
+    [
+      0,
+      0,
+      0,
+      483,
+      0,
+      8,
+      41
+    ],
+    [
+      1,
+      0,
+      7,
+      2,
+      267,
+      0,
+      2
+    ],
+    [
+      1,
+      0,
+      1,
+      4,
+      0,
+      292,
+      6
+    ],
+    [
+      0,
+      0,
+      1,
+      39,
+      10,
+      2,
+      344
+    ]
+  ],
+  "confusion_matrix_dt": [
+    [
+      174,
+      0,
+      14,
+      0,
+      2,
+      4,
+      4
+    ],
+    [
+      0,
+      76,
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      14,
+      0,
+      220,
+      0,
+      9,
+      0,
+      2
+    ],
+    [
+      0,
+      0,
+      0,
+      486,
+      0,
+      11,
+      35
+    ],
+    [
+      2,
+      0,
+      10,
+      2,
+      258,
+      0,
+      7
+    ],
+    [
+      1,
+      0,
+      1,
+      6,
+      0,
+      286,
+      10
+    ],
+    [
+      1,
+      0,
+      1,
+      50,
+      8,
+      6,
+      330
+    ]
+  ],
+  "error_pairs_test": [
+    {
+      "Aktual": "DERMASON",
+      "Diprediksi": "SIRA",
+      "Jumlah Salah": 41,
+      "Porsi Error (%)": 27.0
+    },
+    {
+      "Aktual": "SIRA",
+      "Diprediksi": "DERMASON",
+      "Jumlah Salah": 39,
+      "Porsi Error (%)": 25.7
+    },
+    {
+      "Aktual": "SIRA",
+      "Diprediksi": "HOROZ",
+      "Jumlah Salah": 10,
+      "Porsi Error (%)": 6.6
+    },
+    {
+      "Aktual": "CALI",
+      "Diprediksi": "BARBUNYA",
+      "Jumlah Salah": 9,
+      "Porsi Error (%)": 5.9
+    },
+    {
+      "Aktual": "DERMASON",
+      "Diprediksi": "SEKER",
+      "Jumlah Salah": 8,
+      "Porsi Error (%)": 5.3
+    },
+    {
+      "Aktual": "HOROZ",
+      "Diprediksi": "CALI",
+      "Jumlah Salah": 7,
+      "Porsi Error (%)": 4.6
+    },
+    {
+      "Aktual": "SEKER",
+      "Diprediksi": "SIRA",
+      "Jumlah Salah": 6,
+      "Porsi Error (%)": 3.9
+    },
+    {
+      "Aktual": "CALI",
+      "Diprediksi": "HOROZ",
+      "Jumlah Salah": 5,
+      "Porsi Error (%)": 3.3
+    },
+    {
+      "Aktual": "BARBUNYA",
+      "Diprediksi": "SEKER",
+      "Jumlah Salah": 5,
+      "Porsi Error (%)": 3.3
+    },
+    {
+      "Aktual": "SEKER",
+      "Diprediksi": "DERMASON",
+      "Jumlah Salah": 4,
+      "Porsi Error (%)": 2.6
+    },
+    {
+      "Aktual": "BARBUNYA",
+      "Diprediksi": "CALI",
+      "Jumlah Salah": 3,
+      "Porsi Error (%)": 2.0
+    },
+    {
+      "Aktual": "SIRA",
+      "Diprediksi": "SEKER",
+      "Jumlah Salah": 2,
+      "Porsi Error (%)": 1.3
+    },
+    {
+      "Aktual": "BARBUNYA",
+      "Diprediksi": "SIRA",
+      "Jumlah Salah": 2,
+      "Porsi Error (%)": 1.3
+    },
+    {
+      "Aktual": "HOROZ",
+      "Diprediksi": "DERMASON",
+      "Jumlah Salah": 2,
+      "Porsi Error (%)": 1.3
+    },
+    {
+      "Aktual": "HOROZ",
+      "Diprediksi": "SIRA",
+      "Jumlah Salah": 2,
+      "Porsi Error (%)": 1.3
+    },
+    {
+      "Aktual": "CALI",
+      "Diprediksi": "SIRA",
+      "Jumlah Salah": 2,
+      "Porsi Error (%)": 1.3
+    },
+    {
+      "Aktual": "BARBUNYA",
+      "Diprediksi": "HOROZ",
+      "Jumlah Salah": 1,
+      "Porsi Error (%)": 0.7
+    },
+    {
+      "Aktual": "HOROZ",
+      "Diprediksi": "BARBUNYA",
+      "Jumlah Salah": 1,
+      "Porsi Error (%)": 0.7
+    },
+    {
+      "Aktual": "SEKER",
+      "Diprediksi": "CALI",
+      "Jumlah Salah": 1,
+      "Porsi Error (%)": 0.7
+    },
+    {
+      "Aktual": "SEKER",
+      "Diprediksi": "BARBUNYA",
+      "Jumlah Salah": 1,
+      "Porsi Error (%)": 0.7
+    },
+    {
+      "Aktual": "SIRA",
+      "Diprediksi": "CALI",
+      "Jumlah Salah": 1,
+      "Porsi Error (%)": 0.7
+    }
+  ],
+  "errors": {
+    "total": 152,
+    "pct": 7.480314960629922,
+    "dermason_sira": 80,
+    "dermason_sira_share": 52.63157894736842
+  },
+  "demo": {
+    "sample_index": 5,
+    "actual": "SIRA",
+    "predicted": "SIRA",
+    "max_abs_diff": 0.0,
+    "n_params": 775,
+    "ensemble_diff": 0.0
+  },
+  "r10_permutation_importance": [
+    {
+      "Fitur": "ShapeFactor1",
+      "PI MLP (ΔF1)": 0.167283921,
+      "PI MLP std": 0.0050817199,
+      "PI DT (ΔF1)": 0.0441431799,
+      "PI DT std": 0.0023608779,
+      "DT Gini (%)": 18.7279899909,
+      "Rank MLP": 1,
+      "Rank DT": 9
+    },
+    {
+      "Fitur": "ConvexArea",
+      "PI MLP (ΔF1)": 0.134195858,
+      "PI MLP std": 0.0083456049,
+      "PI DT (ΔF1)": 0.0,
+      "PI DT std": 0.0,
+      "DT Gini (%)": 0.0291131485,
+      "Rank MLP": 2,
+      "Rank DT": 13
+    },
+    {
+      "Fitur": "ShapeFactor2",
+      "PI MLP (ΔF1)": 0.1231248459,
+      "PI MLP std": 0.0052195938,
+      "PI DT (ΔF1)": 0.0014942439,
+      "PI DT std": 0.0011213142,
+      "DT Gini (%)": 0.1519769432,
+      "Rank MLP": 3,
+      "Rank DT": 11
+    },
+    {
+      "Fitur": "Area",
+      "PI MLP (ΔF1)": 0.120977686,
+      "PI MLP std": 0.0079273279,
+      "PI DT (ΔF1)": 0.052628334,
+      "PI DT std": 0.0023597134,
+      "DT Gini (%)": 0.7962737608,
+      "Rank MLP": 4,
+      "Rank DT": 8
+    },
+    {
+      "Fitur": "AspectRation",
+      "PI MLP (ΔF1)": 0.120614039,
+      "PI MLP std": 0.0059351937,
+      "PI DT (ΔF1)": 0.0,
+      "PI DT std": 0.0,
+      "DT Gini (%)": 0.0224379023,
+      "Rank MLP": 5,
+      "Rank DT": 13
+    },
+    {
+      "Fitur": "roundness",
+      "PI MLP (ΔF1)": 0.1033784237,
+      "PI MLP std": 0.0066667499,
+      "PI DT (ΔF1)": 0.1086202385,
+      "PI DT std": 0.0035588506,
+      "DT Gini (%)": 6.8703403091,
+      "Rank MLP": 6,
+      "Rank DT": 5
+    },
+    {
+      "Fitur": "Eccentricity",
+      "PI MLP (ΔF1)": 0.100401703,
+      "PI MLP std": 0.0080864213,
+      "PI DT (ΔF1)": 0.0,
+      "PI DT std": 0.0,
+      "DT Gini (%)": 0.0581419942,
+      "Rank MLP": 7,
+      "Rank DT": 13
+    },
+    {
+      "Fitur": "ShapeFactor4",
+      "PI MLP (ΔF1)": 0.0910753339,
+      "PI MLP std": 0.0037181929,
+      "PI DT (ΔF1)": 0.0708185817,
+      "PI DT std": 0.0044942548,
+      "DT Gini (%)": 1.3301266681,
+      "Rank MLP": 8,
+      "Rank DT": 7
+    },
+    {
+      "Fitur": "MinorAxisLength",
+      "PI MLP (ΔF1)": 0.0311612522,
+      "PI MLP std": 0.0025092431,
+      "PI DT (ΔF1)": 0.22682361,
+      "PI DT std": 0.0073284459,
+      "DT Gini (%)": 9.3598976873,
+      "Rank MLP": 9,
+      "Rank DT": 2
+    },
+    {
+      "Fitur": "MajorAxisLength",
+      "PI MLP (ΔF1)": 0.0236438965,
+      "PI MLP std": 0.0030345014,
+      "PI DT (ΔF1)": 0.2261206179,
+      "PI DT std": 0.0087843172,
+      "DT Gini (%)": 19.8875302512,
+      "Rank MLP": 10,
+      "Rank DT": 3
+    },
+    {
+      "Fitur": "Perimeter",
+      "PI MLP (ΔF1)": 0.0221280429,
+      "PI MLP std": 0.0035451616,
+      "PI DT (ΔF1)": 0.2793708988,
+      "PI DT std": 0.0108506852,
+      "DT Gini (%)": 16.0026539411,
+      "Rank MLP": 11,
+      "Rank DT": 1
+    },
+    {
+      "Fitur": "Compactness",
+      "PI MLP (ΔF1)": 0.0206894652,
+      "PI MLP std": 0.0029967136,
+      "PI DT (ΔF1)": 0.2096750128,
+      "PI DT std": 0.0055219925,
+      "DT Gini (%)": 21.8718914565,
+      "Rank MLP": 12,
+      "Rank DT": 4
+    },
+    {
+      "Fitur": "ShapeFactor3",
+      "PI MLP (ΔF1)": 0.0200521681,
+      "PI MLP std": 0.0031206349,
+      "PI DT (ΔF1)": 0.0800300361,
+      "PI DT std": 0.0038332664,
+      "DT Gini (%)": 3.3190358535,
+      "Rank MLP": 13,
+      "Rank DT": 6
+    },
+    {
+      "Fitur": "EquivDiameter",
+      "PI MLP (ΔF1)": 0.0180481215,
+      "PI MLP std": 0.0019752776,
+      "PI DT (ΔF1)": 0.0,
+      "PI DT std": 0.0,
+      "DT Gini (%)": 0.1222392359,
+      "Rank MLP": 14,
+      "Rank DT": 13
+    },
+    {
+      "Fitur": "Solidity",
+      "PI MLP (ΔF1)": 0.0141797667,
+      "PI MLP std": 0.0034768529,
+      "PI DT (ΔF1)": 0.0106681612,
+      "PI DT std": 0.0013985093,
+      "DT Gini (%)": 1.2007214791,
+      "Rank MLP": 15,
+      "Rank DT": 10
+    },
+    {
+      "Fitur": "Extent",
+      "PI MLP (ΔF1)": 0.0048325088,
+      "PI MLP std": 0.0021551931,
+      "PI DT (ΔF1)": 0.000417311,
+      "PI DT std": 0.0009190337,
+      "DT Gini (%)": 0.2496293783,
+      "Rank MLP": 16,
+      "Rank DT": 12
+    }
+  ],
+  "shap_mlp_validation": [
+    {
+      "Fitur": "ShapeFactor1",
+      "Mean |SHAP|": 0.0683892084,
+      "Share (%)": 14.6791776196
+    },
+    {
+      "Fitur": "ShapeFactor2",
+      "Mean |SHAP|": 0.0503578809,
+      "Share (%)": 10.8089023835
+    },
+    {
+      "Fitur": "roundness",
+      "Mean |SHAP|": 0.0439123591,
+      "Share (%)": 9.4254244715
+    },
+    {
+      "Fitur": "ConvexArea",
+      "Mean |SHAP|": 0.0384647867,
+      "Share (%)": 8.2561481418
+    },
+    {
+      "Fitur": "Area",
+      "Mean |SHAP|": 0.0363131667,
+      "Share (%)": 7.7943207123
+    },
+    {
+      "Fitur": "AspectRation",
+      "Mean |SHAP|": 0.0339922219,
+      "Share (%)": 7.296149122
+    },
+    {
+      "Fitur": "ShapeFactor4",
+      "Mean |SHAP|": 0.031745418,
+      "Share (%)": 6.8138912494
+    },
+    {
+      "Fitur": "Eccentricity",
+      "Mean |SHAP|": 0.0303924491,
+      "Share (%)": 6.5234876849
+    },
+    {
+      "Fitur": "MinorAxisLength",
+      "Mean |SHAP|": 0.0249689959,
+      "Share (%)": 5.3593883239
+    },
+    {
+      "Fitur": "MajorAxisLength",
+      "Mean |SHAP|": 0.0234379706,
+      "Share (%)": 5.0307664347
+    },
+    {
+      "Fitur": "Perimeter",
+      "Mean |SHAP|": 0.0224866579,
+      "Share (%)": 4.8265750247
+    },
+    {
+      "Fitur": "EquivDiameter",
+      "Mean |SHAP|": 0.016479482,
+      "Share (%)": 3.5371844347
+    },
+    {
+      "Fitur": "Solidity",
+      "Mean |SHAP|": 0.0151206921,
+      "Share (%)": 3.2455314263
+    },
+    {
+      "Fitur": "ShapeFactor3",
+      "Mean |SHAP|": 0.0143817024,
+      "Share (%)": 3.0869133954
+    },
+    {
+      "Fitur": "Compactness",
+      "Mean |SHAP|": 0.0122298947,
+      "Share (%)": 2.6250456917
+    },
+    {
+      "Fitur": "Extent",
+      "Mean |SHAP|": 0.0032197556,
+      "Share (%)": 0.6910938838
+    }
+  ],
+  "interpretability": {
+    "spearman_pi_mlp_vs_dt": -0.18667178804797738,
+    "p_pi": 0.4887861137384093,
+    "top5_mlp": [
+      "ShapeFactor1",
+      "ConvexArea",
+      "ShapeFactor2",
+      "Area",
+      "AspectRation"
+    ],
+    "top5_dt": [
+      "Perimeter",
+      "MinorAxisLength",
+      "MajorAxisLength",
+      "Compactness",
+      "roundness"
+    ],
+    "spearman_shap_vs_pi_mlp": 0.9470588235294116
+  },
+  "feature_subset_ablation": [
+    {
+      "Subset": "Semua 16 fitur",
+      "Jumlah Fitur": 16,
+      "CV Macro-F1 (mean)": 0.9446644055,
+      "CV Macro-F1 (std)": 0.00261406,
+      "Waktu total (s)": 31.064155101
+    },
+    {
+      "Subset": "Non-redundan (12 fitur)",
+      "Jumlah Fitur": 12,
+      "CV Macro-F1 (mean)": 0.9450825382,
+      "CV Macro-F1 (std)": 0.001732764,
+      "Waktu total (s)": 38.756728507
+    },
+    {
+      "Subset": "Top-8 PI MLP",
+      "Jumlah Fitur": 8,
+      "CV Macro-F1 (mean)": 0.9406052602,
+      "CV Macro-F1 (std)": 0.0028563386,
+      "Waktu total (s)": 28.747438123
+    }
+  ],
+  "literature_context": [
+    {
+      "Sumber": "Koklu & Ozkan (2020)",
+      "Model": "MLP",
+      "Accuracy (%)": 91.73,
+      "Protokol": "10-fold CV"
+    },
+    {
+      "Sumber": "Koklu & Ozkan (2020)",
+      "Model": "SVM",
+      "Accuracy (%)": 93.13,
+      "Protokol": "10-fold CV"
+    },
+    {
+      "Sumber": "Koklu & Ozkan (2020)",
+      "Model": "Decision Tree",
+      "Accuracy (%)": 92.52,
+      "Protokol": "10-fold CV"
+    },
+    {
+      "Sumber": "Koklu & Ozkan (2020)",
+      "Model": "kNN",
+      "Accuracy (%)": 87.92,
+      "Protokol": "10-fold CV"
+    },
+    {
+      "Sumber": "Proyek ini",
+      "Model": "MLP final (ensemble)",
+      "Accuracy (%)": 92.52,
+      "Protokol": "Hold-out test 15%, dedup"
+    },
+    {
+      "Sumber": "Proyek ini",
+      "Model": "Decision Tree final",
+      "Accuracy (%)": 90.06,
+      "Protokol": "Hold-out test 15%, dedup"
+    }
+  ],
+  "summary_lines": [
+    "1. Model final MLP: Ensemble 5×MLP {'hidden': (32,), 'alpha': 0.001, 'lr': 0.001, 'smote': False, 'activation': 'tanh'}. Baseline: B1: DT-Tuned (depth=14, leaf=20).",
+    "2. Test Set — MLP: Accuracy 0.9252 [95% CI 0.9139–0.9370], Macro-F1 0.9388 [0.9287–0.9484]; DT: Accuracy 0.9006, Macro-F1 0.9116.",
+    "3. Selisih MLP−DT: +2.46 pp Accuracy, +2.72 pp Macro-F1 (95% CI Δ Macro-F1 +1.73 s.d. +3.74 pp); McNemar p = 3.14e-06 (signifikan).",
+    "4. E1: arsitektur terbaik (32,); perbedaan antar-arsitektur yang 'tidak nyata' (paired t-test): 2/3. Gap Train−Val terbesar pada E1: (256, 128, 64) [45959 param].",
+    "5. E2: lr terbaik 0.001, alpha terbaik 0.01. A1 tanpa scaling: Val Macro-F1 0.3318 (runtuh).",
+    "6. Tuning gabungan CV: {'hidden': (32,), 'alpha': 0.001, 'lr': 0.001, 'smote': False}; model tunggal terbaik di Validation: C4: CV-grid + tanh (Val Macro-F1 0.9391); ensemble 5 MLP: 0.9407.",
+    "7. Error Test: 152 sampel (7.48%); DERMASON↔SIRA 80 (52.6% dari error).",
+    "8. Permutation importance MLP vs DT (metrik sama): Spearman ρ = -0.187; Top-5 MLP ['ShapeFactor1', 'ConvexArea', 'ShapeFactor2', 'Area', 'AspectRation'].",
+    "9. Demo forward pass manual: selisih maksimum vs predict_proba = 0.0e+00."
+  ],
+  "test_headline": {
+    "mlp_acc": 0.9251968503937008,
+    "mlp_f1": 0.9388187912354559,
+    "dt_acc": 0.9005905511811023,
+    "dt_f1": 0.9116036906643566
+  }
+}

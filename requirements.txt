@@ -1,0 +1,13 @@
+# Dependensi inti untuk reproduksi notebook.ipynb (KOM1327 Topik 7)
+# Diuji pada Python 3.11–3.13 (lokal & Google Colab)
+numpy>=1.26,<3.0
+pandas>=2.1,<4.0
+scipy>=1.11,<2.0
+scikit-learn>=1.4,<2.0
+imbalanced-learn>=0.12,<1.0
+matplotlib>=3.8,<4.0
+shap>=0.45,<1.0
+lime>=0.2.0.1,<1.0
+jupyter>=1.0
+nbconvert>=7.0
+ipykernel>=6.0

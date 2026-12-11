@@ -1,0 +1,4 @@
+Model,Peran,Test Accuracy,Test Macro-F1,Waktu Latih (s),Inferensi (ms/1000 sampel)
+"MLP FINAL: Ensemble 5×MLP {'hidden': (32,), 'alpha': 0.001, 'lr': 0.001, 'smote': False, 'activation': 'tanh'}",utama,0.9251968503937008,0.9388187912354559,48.54569064399993,9.265958169411476
+"Baseline DT FINAL: B1: DT-Tuned (depth=14, leaf=20)",utama,0.9005905511811023,0.9116036906643566,0.26857638299998143,0.7187864172210969
+Sensitivitas R15: MLP final dilatih Train+Val,sensitivitas,0.9242125984251969,0.9374415264935235,48.07497529800003,8.983217027681944

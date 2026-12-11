@@ -1,0 +1,7 @@
+Sumber,Model,Accuracy (%),Protokol
+Koklu & Ozkan (2020),MLP,91.73,10-fold CV
+Koklu & Ozkan (2020),SVM,93.13,10-fold CV
+Koklu & Ozkan (2020),Decision Tree,92.52,10-fold CV
+Koklu & Ozkan (2020),kNN,87.92,10-fold CV
+Proyek ini,MLP final (ensemble),92.52,"Hold-out test 15%, dedup"
+Proyek ini,Decision Tree final,90.06,"Hold-out test 15%, dedup"

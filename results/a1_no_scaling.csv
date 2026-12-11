@@ -1,0 +1,2 @@
+Skenario,Train Macro-F1,Val Acc (mean),Val Macro-F1 (mean),Val Macro-F1 (std),Gap F1 (Train-Val),Waktu Latih (s),Iterasi (mean),Konvergen,Δ vs Terbaik,p (vs terbaik),Beda Nyata?
+"A1: (32,) lr=0.001 alpha=0.01 TANPA scaling",0.333250538566897,0.4196947316592811,0.33178548529826785,0.07106814405858469,0.0014650532686291684,2.3875235426000474,48.6,5/5,0.0,,terbaik
