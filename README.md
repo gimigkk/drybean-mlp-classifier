@@ -58,6 +58,7 @@ jupyter nbconvert --to notebook --execute --inplace notebook.ipynb
 │   └── scripts/                 # Skrip pembangun slide HTML/PDF & GIF training PPTX
 ├── laporan.docx                 # Laporan akhir proyek (format PPTA IPB 2026)
 ├── notebook.ipynb               # Notebook eksperimen end-to-end (45 sel, 5 seed)
+├── Slide Presentasi_Proyek AI.pdf # Slide PPT Presentasi
 ├── requirements.txt             # Daftar dependensi Python untuk reproduksi
 └── README.md
 ```
